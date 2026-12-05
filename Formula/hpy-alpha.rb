@@ -1,25 +1,25 @@
 class HpyAlpha < Formula
   desc "The HappyProto command line"
   homepage "https://happyproto.at"
-  version "1.0.0-alpha.35"
+  version "1.0.0-alpha.36"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/happyproto/cli/releases/download/v1.0.0-alpha.35/hpy-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "cb8cd39e24cde8e06cfe505cdc941e590195f15708012b22e35250cd63519420"
+      url "https://github.com/happyproto/cli/releases/download/v1.0.0-alpha.36/hpy-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "cf8b7a3584c114afe20a22b9e5a2a9dc9fbd19cf4e511d441028cd96818cd057"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/happyproto/cli/releases/download/v1.0.0-alpha.35/hpy-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "cd41d11fac87a9471afabb75d8c2bf0b989fdb05ac52ce7654974622a2870c06"
+      url "https://github.com/happyproto/cli/releases/download/v1.0.0-alpha.36/hpy-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "aa7b318fe2e47806ae6359cbc034f4b28fefb7228513114aa4007e28e49436ca"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/happyproto/cli/releases/download/v1.0.0-alpha.35/hpy-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "ebb38fbccc8b44e5484f4ac62151798b4fb037cff22fd54c3ce7ad114162b69c"
+      url "https://github.com/happyproto/cli/releases/download/v1.0.0-alpha.36/hpy-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "84f545588ac8819abe371c2fa65cc5b6c0b73124a634d5fcbdd457302982b9e9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/happyproto/cli/releases/download/v1.0.0-alpha.35/hpy-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "247533903b7d2763517bd96fb501f48efccfa7fa01aa329b171454877dbfdd82"
+      url "https://github.com/happyproto/cli/releases/download/v1.0.0-alpha.36/hpy-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "ced9ffe44c566f069d182b9fb437a63b437d011e2266ac15f986489656319c2b"
     end
   end
   license "MIT"
